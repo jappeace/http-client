@@ -3,5 +3,11 @@ packages:
   http-client-tls
   -- http-client-openssl
   http-conduit
+  ../ram
+  ../crypton
+  ../crypton-x509-1.8.0
+  ../crypton-x509-validation-1.8.0
+  ../tls-2.2.2
+  ../hpke-0.0.0
 
 tests: True
